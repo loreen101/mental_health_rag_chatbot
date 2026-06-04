@@ -211,9 +211,13 @@ The chatbot features an intuitive, user-friendly web interface built with modern
 - Visual emotion indicators
 - Source citations below responses
 
+![MindBridge UI 1](static/ui1.png)
 
+![MindBridge UI 2](static/ui2.png)
 
-*Note: Add screenshots of your UI here*
+![MindBridge UI 3](static/ui3.png)
+
+![MindBridge UI 4](static/ui4.png)
 
 ---
 
